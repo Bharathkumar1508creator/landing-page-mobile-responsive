@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<link rel="stylesheet" 
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <title>Landing Page Carousel</title>
+
+<style>
+
+    html{
+        scroll-behavior: smooth;
+    }
+    /*  */
+    .nav-logo img:hover{
+        transform-style: preserve-3d;
+        transition: all 0.6s ease;
+        border-radius: 100px solid white;
+        box-shadow: 2px 5px 10px 2px white;
+    }
+
+    /*  */
+    .nav-li:hover{
+        border-bottom: 5px solid cyan;
+    }
+    /*  */
+
+    .main-cont{
+        background-image: url(purple\ bg.jpg);
+        height: 100vh;
+        width: 100%;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+    .main-cont{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        
+    }
+    .card-main{
+        box-shadow: 5px 2px 10px 5px white;
+    }
+    .cont-carousel{
+        background-image: url(purple\ bg.jpg);
+        height: 100vh;
+        width: 100%;
+        background-size: cover;
+        background-repeat: no-repeat;
+        padding-top: 100px;
+        /* display: flex;
+        align-items: center;
+        justify-content: center; */
+        animation: fadein 1.2s forwards ease-out;
+    }
+     @keyframes fadein {
+
+        0%{
+            transform: translateX(-40px);
+            opacity: 0;
+        }
+        100%{
+            transform: translateX(0px);
+            opacity: 1;
+        }
+        
+    }
+
+    .cont-two{
+       background-color: rgba(111, 139, 134, 0.45);
+    }
+    .card-div{
+        border-bottom-left-radius: 50px;
+        border-top-right-radius: 50px;
+        animation: left-right 0.6s ease;
+        transform-style: preserve-3d;
+        transition: all 0.6s ease;
+        transform: rotateY(-100deg);
+    }
+    .card-div:hover{
+        transition: all 0.6s ease;
+         transform: rotateY(0deg);
+    }
+    @keyframes left-right {
+        
+        0%{
+            transform: translateX(-50px);
+            opacity: 0;
+        }
+        100%{
+            transform: translateX(0);
+            opacity: 1;
+        }
+    }
+    .container-three{
+        border: 3px groove white;
+        border-radius: 30px;
+    }
+    .body:active{
+       box-shadow: 2px 5px 10px 5px white;
+    }
+    .card-two{
+        border: 2px groove black;
+        border-radius: 20px ;
+    }
+.container-four{
+    background-color: rgba(188, 147, 168, 0.8);
+}
+
+    /* .card-three{
+        border: 2px groove black;
+        border-radius: 20px ;
+        height: 50vh;
+    } */
+</style>
+
+</head>
+<body>
+
+<header class="sticky-top">
+
+    <nav class="navbar navbar-dark bg-dark navbar-expand-lg ">
+        <div class="nav-logo">
+        <img src="Screenshot_2025-10-28_151654-removebg-preview.png" alt="" class="mx-3" style="width: 50px;">
+        </div>
+        <a href="" class="navbar-brand"><strong>3D Coverflow</strong></a>
+          <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="navbar-collapse">
+          
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item nav-li"><a href="#Home" class="nav-link">Home</a></li>
+                <li class="nav-item nav-li"><a href="#About" class="nav-link">About</a></li>
+                <li class="nav-item nav-li"><a href="#Contact" class="nav-link">Contact</a></li>
+                <li class="nav-item nav-li me-2"><a href="" class="nav-link">Github</a></li>
+            </ul>
+
+        </div>
+    
+    
+    </nav>
+</header> 
+
+
+<!-- carousel -->
+
+<main>
+ 
+    <section id="Home">
+
+  <div class="container-fluid cont-carousel">
+    
+<div class="carousel slide " id="Carousel-animation" >
+
+
+    <div class="carousel-indicators">
+
+        <button type="button" data-bs-target="#Carousel-animation" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#Carousel-animation" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#Carousel-animation" data-bs-slide-to="2"></button>
+        <button type="button" data-bs-target="#Carousel-animation" data-bs-slide-to="3"></button>
+        <button type="button" data-bs-target="#Carousel-animation" data-bs-slide-to="4"></button>
+        <button type="button" data-bs-target="#Carousel-animation" data-bs-slide-to="5"></button>
+    </div>
+
+    <div class="carousel-inner">
+
+       <!-- item-1 -->
+
+    <div class="carousel-item active">
+
+        <div class="card mx-auto" style="width: 500px;">
+        
+            <img src="/cascading-waterfall.jpg" class="rounded d-flex mx-auto" alt="" width="500px">
+          </div>
+         <div class="carousel-caption " style="text-align: center;">
+  <strong>Waterfall</strong>
+  <p>Cascading water through lush green forest</p>
+</div>
+
+        </div>
+
+
+       <!-- item-2 -->
+
+     <div class="carousel-item ">
+
+<div class="card mx-auto" style="width: 500px;">
+
+<img src="/forest-path.jpg" alt="" width="100%" class="rounded d-flex mx-auto ">
+</div>
+
+<div class="carousel-caption" style="text-align: center;">
+  <strong>Forest</strong>
+  <p>A winding trail through ancient woodland</p>
+</div>
+
+
+
+</div>
+
+<!-- item-3 -->
+
+<div class="carousel-item ">
+
+<div class="card mx-auto" style="width: 500px;">
+  <img src="/mountain-landscape.jpg" alt="" width="500px" class="rounded d-flex mx-auto">
+</div>
+<div class="carousel-caption" style="text-align: center;">
+<strong>Mountain-landscape</strong>
+  <p>Majestic peaks covered in snow during golden hour</p>
+</div>
+
+</div>
+
+<!-- item-4 -->
+
+<div class="carousel-item">
+
+  <div class="card mx-auto" style="width: 500px;">
+    <img src="/ocean-sunset-golden-hour.jpg" alt="" width="500px" class="rounded d-flex mx-auto">
+  </div>
+
+  <div class="carousel-caption" style="text-align: center;">
+    <strong>Ocean Sunset</strong>
+  <p>Golden hour over endless ocean waves</p>
+  </div>
+
+
+</div>
+
+<!-- item-5 -->
+
+<div class="carousel-item ">
+
+<div class="card mx-auto" style="width: 500px;">
+    <img src="/rolling-sand-dunes.jpg" alt="" width="500px" class="rounded d-flex mx-auto">
+</div>
+
+<div class="carousel-caption" style="text-align: center;">
+    <strong>Rolling Sandunes</strong>
+  <p>Rolling sand dunes under vast blue skies</p>
+</div>
+
+
+
+
+</div>
+
+<!-- item-6 -->
+
+<div class="carousel-item">
+
+  <div class="card mx-auto" style="width: 500px;" >
+    <img src="/starry-night.jpg" alt="" width="500px" class="rounded d-flex mx-auto">
+  </div>
+
+  <div class="carousel-caption" style="text-align: center;">
+    <strong>Starry night</strong>
+  <p>Countless stars illuminating the dark sky</p>
+  </div>
+
+
+</div>
+
+
+
+    </div>
+    
+<button class="carousel-control-prev" type="button" data-bs-target="#Carousel-animation" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+</button>
+
+<button class="carousel-control-next" type="button" data-bs-target="#Carousel-animation" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+</button>
+
+
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- bg-2 -->
+
+<section id="About">
+
+<div class="container-fluid cont-two">
+
+<div class="row">
+
+
+<!-- col-1 -->
+<div class="col-12 col-sm-12 col-md-12 col-lg-12 mt-3" style="text-align: center;">
+    <strong class="h1 pt-5 " style="font-weight: bolder; ">
+        Discover 3D Coverflow
+    </strong>
+    <div style="font-weight: bold; " class="text-dark">A revolutionary way to showcase your visual content with stunning 3D effects and seamless interactions</div>
+</div>
+
+
+
+
+<!-- col-2 -->
+
+<div class="col-12 col-sm-12 col-md-6 col-lg-6 mt-5">
+
+<div class="card-body card-div mt-5 mx-auto" style="width: 300px; height: 400px; background-color: transparent; border: 5px solid black;">
+
+<div class="d-flex justify-content-center">
+    <img src="Screenshot_2025-10-28_151654-removebg-preview.png" alt="" width="100"px>
+</div>
+
+<div>
+    <strong class=" d-flex justify-content-center mt-3">3D Coverflow</strong>
+    <p class=" d-flex justify-content-center mt-3">Transform your image galleries <br>
+        into immersive 3D experiences</p>
+</div>
+
+<div class="d-flex justify-content-around">
+    <button class="btn btn-outline-dark " type="button">HTML5</button>
+    <button class="btn btn-outline-dark " type="button">CSS3</button>
+</div>
+<div class="d-flex justify-content-around mt-3">
+    <button class="btn btn-outline-dark " type="button">JavaScript</button>
+    <button class="btn btn-outline-dark " type="button">BootStrap</button>
+</div>
+
+</div>
+
+
+</div>
+
+
+<!-- col-3 -->
+
+<div class="col-12 col-sm-12 col-md-6 col-lg-6 mt-5">
+
+    <h4 class="mt-3 text-dark"><strong>Elevate Your Gallery Experience</strong></h4>
+    <div class="col-8 col-sm-8 col-md-8 col-lg-8 mt-5 text-dark">3D Coverflow is brought to you by TemplateMo. Transform the way you present images with our cutting-edge 3D coverflow technology. Create immersive, interactive galleries that captivate your audience and leave a lasting impression.</div>
+     <div class="col-8 col-sm-8 col-md-8 col-lg-8 mt-5 text-dark">Whether you're showcasing portfolio pieces, product images, or creating an interactive story, our 3D coverflow brings your content to life with fluid animations and intuitive controls.</div>
+ 
+     <div class="mt-5">
+        <h6>☑️ Smooth 3D transitions with hardware acceleration</h6>
+        <h6>☑️ Touch-enabled navigation for mobile devices</h6>
+        <h6>☑️ Customizable autoplay and timing controls</h6>
+        <h6>☑️ Keyboard navigation support</h6>
+        <h6>☑️ Reflection effects for added depth</h6>
+     </div>
+   
+     <button type="button" class="btn mt-5" style="background-color: plum;">Start Your Projects→</button>
+
+</div>
+
+
+<!-- <div class="col-12 col-md-3 col-lg-3 d-flex">
+    <h1><strong>60fps</strong></h1>
+    <span class="h6">Smooth Performance</span>
+
+    <h1><strong>60fps</strong></h1>
+    <span class="h6">Smooth Performance</span>
+
+    <h1><strong>60fps</strong></h1>
+    <span class="h6">Smooth Performance</span>
+
+    <h1><strong>60fps</strong></h1>
+    <span class="h6">Smooth Performance</span>
+</div> -->
+
+
+<!-- <div class="row">
+
+ <div class="col-12 col-sm-6 col-md-12">   
+
+<div class=" d-flex justify-content-center align-items-center" style="height: 40vh; gap: 100px;">
+
+<div class="">
+    <h1><strong>6FPS</strong></h1>
+    <P>Smooth Performance</P>
+</div>
+
+<div>
+    <h1><strong>100%</strong></h1>
+    <P>Responsive Design</P>
+</div>
+
+<div>
+    <h1><strong>3D</strong></h1>
+    <P>Visual Effects</P>
+</div>
+
+<div>
+    <h1><strong>∞</strong></h1>
+    <P>Customization</P>
+</div>
+
+
+
+
+</div>
+
+</div>
+
+
+</div> -->
+
+
+<!-- <div class="row mt-5 bg-light mx-auto">
+
+    
+
+<div class="col-6 col-sm-6 col-md-2 col-lg-2 mx-">
+    <h1><strong>6FPS</strong></h1>
+    <P>Smooth Performance</P>
+</div>
+
+
+<div class="col-6 col-sm-6 col-md-2 col-lg-2 mx-">
+    <h1><strong>100%</strong></h1>
+    <P>Responsive Design</P>
+</div>
+
+<div class="col-6 col-sm-6 col-md-2 col-lg-2 mx-">
+    <h1><strong>3D</strong></h1>
+    <P>Visual Effects</P>
+</div>
+
+<div class="col-6 col-sm-6 col-md-2 col-lg-2 mx-">
+    <h1><strong>∞</strong></h1>
+    <P>Customization</P>
+</div>
+
+
+
+
+
+
+</div> -->
+
+<div class="container mt-3  ">
+    <div class="row mx-5 mb-3 mt-3 container-three bg-dark text-light">
+
+        
+
+<div class="col-6 col-sm-4 col-md-3 col-lg-3 mx-auto">
+     <h1><strong>6FPS</strong></h1>
+    <P>Smooth Performance</P>
+</div>
+
+<div class="col-6 col-sm-4 col-md-3 col-lg-3 mx-auto">
+   <h1><strong>100%</strong></h1>
+    <P>Responsive Design</P>
+
+</div>
+
+<div class="col-6 col-sm-6col-md-3 col-lg-3 mx-auto">
+     <h1><strong>3D</strong></h1>
+    <P>Visual Effects</P>
+</div>
+
+<div class="col-6 col-sm-4 col-md-3 col-lg-3 ">
+<h1><strong>∞</strong></h1>
+    <P>Customization</P>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+<!-- bg-3 -->
+
+<section id="Contact">
+
+<div class="container-fluid container-four mt-5">
+
+<div class="row">
+
+
+<div class="col-12 col-sm-12 col-md-12 col-lg-12 mt-5 ">
+
+
+<div class="col-12 col-sm-12 col-md-12 col-lg-12" style="text-align: center;">
+    <h1><strong>
+        Get In Touch
+    </strong></h1>
+    <p><strong>
+        Have a project in mind? Let's create something amazing together.
+    </strong></p>
+</div>
+
+
+
+
+</div>
+
+<!-- row -->
+
+<div class="row">
+
+<div class="col-12 col-sm-12 col-md-4 col-lg-4 mx-auto">
+
+<h5><strong>
+    Let's Connect
+</strong></h5>
+<p>
+    We're here to help bring your vision to life. Whether you need a stunning gallery, a complete website redesign, or custom development work, we'd love to hear from you.
+</p>
+<div>
+<div class="card container-four">
+<div>
+    <div class="card-body body form-control mb-3" >
+  <div class="form-label d-inline">  
+email
+hello@3dcoverflow.com
+</div>     
+    </div>
+</div>
+
+    <div class="card-body body form-control mb-3">
+  <div class="form-label d-inline">  
+Phone
++1 (555) 123-4567
+</div>     
+    </div>
+
+
+<div>
+    <div class="card-body body form-control mb-3">
+  <div class="form-label d-inline">  
+Address
+123 Design Street, San Francisco, CA 94102
+</div>     
+    </div>
+</div>
+
+<div>
+    <div class="card-body body form-control mb-3">
+  <div class="form-label d-inline">  
+Business Hours
+Monday - Friday: 9:00 AM - 6:00 PM PST
+</div>     
+    </div>
+</div>
+
+</div>
+</div>
+
+</div>
+
+<div class="col-12 col-sm-12 col-md-4 col-lg-4 me-5 mt-5 mb-5">
+
+<div class="card-body card-two">
+
+<form action="">
+
+<div>
+    <label for="name" class="form-label">Your Name</label>
+    <input id="name" type="text" class="form-control" required>
+</div>
+
+<div>
+    <label for="email" class="form-label">E-mail</label>
+    <input id="email" type="email" class="form-control" required>
+</div>
+
+<div>
+    <label for="subject" class="form-label">Subject</label>
+    <input id="subject" type="text" class="form-control">
+</div>
+
+<div>
+    <label for="" class="form-label">
+        messege
+    </label>
+    <textarea name="" id="" cols="30" rows="10" class="form-control"></textarea>
+</div>
+
+
+<div class="d-flex justify-content-center">
+<button type="button" class="btn btn-outline-secondary mx-5 mt-3">Send</button>
+</div> 
+
+</form>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+</div>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div>  
+
+</div> 
+
+
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</main>
+
+
+<hr>
+
+
+<footer class="bg-dark text-light">
+<div class="container">
+    <div class="row">
+
+    <div class="col-12 col-sm-12 col-md-6 col-lg-6 ">
+        <span>© 2025 3D Coverflow.</span>
+        <span>All rights reserved. </span>
+        <span>| Designed by TemplateMo</span>
+    </div>
+
+
+<div class="col-12 col-sm-12 col-md-6 col-lg-6 d-flex justify-content-end">
+    
+    <span class="mx-5">Privacy Policy</span>
+   
+    
+     <span class="mx-5">Terms of Service</span>
+    
+    
+</div>
+
+    </div>
+</div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+</body>
+</html>
